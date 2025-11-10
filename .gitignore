@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Package files (keep package-lock.json for consistency)
+yarn.lock
+
+# Docker
+docker-compose.override.yml
+
